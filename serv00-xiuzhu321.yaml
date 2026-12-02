@@ -60,7 +60,7 @@ dns:
       - https://dns.cloudflare.com/dns-query
       - https://dns.google/dns-query
 proxies:
-  - name: latitude-s9-vmess
+  - name: latitude-s9-vmss
     type: vmess
     server: 128.204.223.116
     port: 33806
@@ -68,13 +68,13 @@ proxies:
     alterId: 0
     cipher: none
     tls: false
-    servername: ""
+    servername: ''
     network: ws
     ws-opts:
       path: /vmess-argo?ed=2048
       headers:
-        Host: ""
-  - name: latitude-s9-vmess-argo
+        Host: ''
+  - name: latitude-s9-vmss-argo
     type: vmess
     server: cf.877774.xyz
     port: 443
@@ -82,13 +82,13 @@ proxies:
     alterId: 0
     cipher: none
     tls: true
-    servername: looking-inspector-individual-surfaces.trycloudflare.com
+    servername: beats-electronic-hugh-regulated.trycloudflare.com
     network: ws
     ws-opts:
       path: /vmess-argo?ed=2048
       headers:
-        Host: looking-inspector-individual-surfaces.trycloudflare.com
-  - name: latitude-s9-hysteria2
+        Host: beats-electronic-hugh-regulated.trycloudflare.com
+  - name: latitude-s9-hy2
     type: hysteria2
     server: 128.204.223.116
     port: 58244
@@ -114,16 +114,16 @@ proxy-groups:
       - DIRECT
       - REJECT
       - ♻️ 自动选择
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
     url: https://www.gstatic.com/generate_204
     interval: 300
@@ -135,9 +135,9 @@ proxy-groups:
       - DIRECT
       - REJECT
       - ♻️ 自动选择
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
   - type: select
     name: 🔒 国内服务
@@ -146,9 +146,9 @@ proxy-groups:
       - DIRECT
       - REJECT
       - ♻️ 自动选择
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
   - type: select
     name: 🌏 非中国
@@ -157,9 +157,9 @@ proxy-groups:
       - DIRECT
       - REJECT
       - ♻️ 自动选择
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
   - type: select
     name: 🐟 漏网之鱼
@@ -168,9 +168,9 @@ proxy-groups:
       - DIRECT
       - REJECT
       - ♻️ 自动选择
-      - latitude-s9-vmess
-      - latitude-s9-vmess-argo
-      - latitude-s9-hysteria2
+      - latitude-s9-vmss
+      - latitude-s9-vmss-argo
+      - latitude-s9-hy2
       - latitude-s9-tuic
 rules:
   - RULE-SET,geolocation-cn,🔒 国内服务
