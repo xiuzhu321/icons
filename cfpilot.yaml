@@ -1,0 +1,791 @@
+# CFPilot 自动生成订阅
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+unified-delay: true
+tcp-concurrent: true
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://223.5.5.5/dns-query
+    - https://dns.alidns.com/dns-query
+  fallback:
+    - 8.8.4.4
+    - 1.1.1.1
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+
+proxies:
+  - name: "优选域名 www.udemy.com #1"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: www.udemy.com
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选域名 www.digitalocean.com #2"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: www.digitalocean.com
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SJC圣何塞_1.43 #1"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.64.79.99
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.27 #2"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.19.63.147
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.25 #3"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.17.177.147
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.23 #4"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 190.93.247.68
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.16 #5"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.18.138.109
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.16 #6"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.66.47.132
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.05 #7"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.16.142.103
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SJC圣何塞_1.2 #8"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.64.79.244
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.56 #9"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.18.205.86
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.34 #10"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 188.114.96.137
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SEA西雅图_2.29 #11"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.67.174.232
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.26 #12"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.19.199.101
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SJC圣何塞_2.26 #13"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.27.71.154
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.24 #14"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.16.113.117
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.2 #15"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.20.38.231
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_2.19 #16"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 162.159.207.203
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_HKG香港_14.35 #17"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.25.244.162
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_HKG香港_11.04 #18"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.66.214.251
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_HKG香港_9.96 #19"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.21.92.59
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_HKG香港_6.91 #20"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.66.209.76
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_5.68 #21"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.20.58.20
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_HKG香港_5.66 #22"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.21.83.12
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_ICN首尔_1.81 #23"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.65.90.35
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_加利福尼亚_1.81 #24"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 209.87.94.5
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SIN新加坡_0.75 #25"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.18.42.212
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SIN新加坡_0.54 #26"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.64.146.145
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_SIN新加坡_0.51 #27"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.18.37.107
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_DEN丹佛_2.14 #28"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 103.31.4.166
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.86 #29"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.64.77.109
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.59 #30"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.24.79.243
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.58 #31"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.26.6.184
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.58 #32"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.66.203.92
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.47 #33"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.25.130.239
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_1.46 #34"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.18.184.94
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_1.4 #35"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 172.67.83.217
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_3.48 #36"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 190.93.247.141
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_3.29 #37"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.19.77.110
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_3.15 #38"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.27.22.174
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_LAX洛杉矶_3.01 #39"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.17.41.90
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+  - name: "优选IPv4_FRA法兰克福_2.78 #40"
+    type: vless
+    uuid: 7a00cee9-c3be-41d8-87b6-da0c4359ecf7
+    server: 104.26.13.155
+    port: 443
+    network: ws
+    tls: true
+    servername: 0t0fscog.pages.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/zsaydjhcfb"
+      headers:
+        Host: 0t0fscog.pages.dev
+
+proxy-groups:
+  - name: "CFPilot"
+    type: select
+    proxies:
+      - "自动选择"
+      - "故障转移"
+      - "优选IPv4"
+      - "优选域名 www.udemy.com #1"
+      - "优选域名 www.digitalocean.com #2"
+      - "优选IPv4_SJC圣何塞_1.43 #1"
+      - "优选IPv4_LAX洛杉矶_1.27 #2"
+      - "优选IPv4_LAX洛杉矶_1.25 #3"
+      - "优选IPv4_LAX洛杉矶_1.23 #4"
+      - "优选IPv4_LAX洛杉矶_1.16 #5"
+      - "优选IPv4_LAX洛杉矶_1.16 #6"
+      - "优选IPv4_LAX洛杉矶_1.05 #7"
+      - "优选IPv4_SJC圣何塞_1.2 #8"
+      - "优选IPv4_LAX洛杉矶_2.56 #9"
+      - "优选IPv4_LAX洛杉矶_2.34 #10"
+      - "优选IPv4_SEA西雅图_2.29 #11"
+      - "优选IPv4_LAX洛杉矶_2.26 #12"
+      - "优选IPv4_SJC圣何塞_2.26 #13"
+      - "优选IPv4_LAX洛杉矶_2.24 #14"
+      - "优选IPv4_LAX洛杉矶_2.2 #15"
+      - "优选IPv4_LAX洛杉矶_2.19 #16"
+      - "优选IPv4_HKG香港_14.35 #17"
+      - "优选IPv4_HKG香港_11.04 #18"
+      - "优选IPv4_HKG香港_9.96 #19"
+      - "优选IPv4_HKG香港_6.91 #20"
+      - "优选IPv4_FRA法兰克福_5.68 #21"
+      - "优选IPv4_HKG香港_5.66 #22"
+      - "优选IPv4_ICN首尔_1.81 #23"
+      - "优选IPv4_加利福尼亚_1.81 #24"
+      - "优选IPv4_SIN新加坡_0.75 #25"
+      - "优选IPv4_SIN新加坡_0.54 #26"
+      - "优选IPv4_SIN新加坡_0.51 #27"
+      - "优选IPv4_DEN丹佛_2.14 #28"
+      - "优选IPv4_FRA法兰克福_1.86 #29"
+      - "优选IPv4_FRA法兰克福_1.59 #30"
+      - "优选IPv4_FRA法兰克福_1.58 #31"
+      - "优选IPv4_FRA法兰克福_1.58 #32"
+      - "优选IPv4_FRA法兰克福_1.47 #33"
+      - "优选IPv4_LAX洛杉矶_1.46 #34"
+      - "优选IPv4_FRA法兰克福_1.4 #35"
+      - "优选IPv4_LAX洛杉矶_3.48 #36"
+      - "优选IPv4_LAX洛杉矶_3.29 #37"
+      - "优选IPv4_FRA法兰克福_3.15 #38"
+      - "优选IPv4_LAX洛杉矶_3.01 #39"
+      - "优选IPv4_FRA法兰克福_2.78 #40"
+
+  - name: "自动选择"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "优选域名 www.udemy.com #1"
+      - "优选域名 www.digitalocean.com #2"
+      - "优选IPv4_SJC圣何塞_1.43 #1"
+      - "优选IPv4_LAX洛杉矶_1.27 #2"
+      - "优选IPv4_LAX洛杉矶_1.25 #3"
+      - "优选IPv4_LAX洛杉矶_1.23 #4"
+      - "优选IPv4_LAX洛杉矶_1.16 #5"
+      - "优选IPv4_LAX洛杉矶_1.16 #6"
+      - "优选IPv4_LAX洛杉矶_1.05 #7"
+      - "优选IPv4_SJC圣何塞_1.2 #8"
+      - "优选IPv4_LAX洛杉矶_2.56 #9"
+      - "优选IPv4_LAX洛杉矶_2.34 #10"
+      - "优选IPv4_SEA西雅图_2.29 #11"
+      - "优选IPv4_LAX洛杉矶_2.26 #12"
+      - "优选IPv4_SJC圣何塞_2.26 #13"
+      - "优选IPv4_LAX洛杉矶_2.24 #14"
+      - "优选IPv4_LAX洛杉矶_2.2 #15"
+      - "优选IPv4_LAX洛杉矶_2.19 #16"
+      - "优选IPv4_HKG香港_14.35 #17"
+      - "优选IPv4_HKG香港_11.04 #18"
+      - "优选IPv4_HKG香港_9.96 #19"
+      - "优选IPv4_HKG香港_6.91 #20"
+      - "优选IPv4_FRA法兰克福_5.68 #21"
+      - "优选IPv4_HKG香港_5.66 #22"
+      - "优选IPv4_ICN首尔_1.81 #23"
+      - "优选IPv4_加利福尼亚_1.81 #24"
+      - "优选IPv4_SIN新加坡_0.75 #25"
+      - "优选IPv4_SIN新加坡_0.54 #26"
+      - "优选IPv4_SIN新加坡_0.51 #27"
+      - "优选IPv4_DEN丹佛_2.14 #28"
+      - "优选IPv4_FRA法兰克福_1.86 #29"
+      - "优选IPv4_FRA法兰克福_1.59 #30"
+      - "优选IPv4_FRA法兰克福_1.58 #31"
+      - "优选IPv4_FRA法兰克福_1.58 #32"
+      - "优选IPv4_FRA法兰克福_1.47 #33"
+      - "优选IPv4_LAX洛杉矶_1.46 #34"
+      - "优选IPv4_FRA法兰克福_1.4 #35"
+      - "优选IPv4_LAX洛杉矶_3.48 #36"
+      - "优选IPv4_LAX洛杉矶_3.29 #37"
+      - "优选IPv4_FRA法兰克福_3.15 #38"
+      - "优选IPv4_LAX洛杉矶_3.01 #39"
+      - "优选IPv4_FRA法兰克福_2.78 #40"
+
+  - name: "故障转移"
+    type: fallback
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    proxies:
+      - "优选域名 www.udemy.com #1"
+      - "优选域名 www.digitalocean.com #2"
+      - "优选IPv4_SJC圣何塞_1.43 #1"
+      - "优选IPv4_LAX洛杉矶_1.27 #2"
+      - "优选IPv4_LAX洛杉矶_1.25 #3"
+      - "优选IPv4_LAX洛杉矶_1.23 #4"
+      - "优选IPv4_LAX洛杉矶_1.16 #5"
+      - "优选IPv4_LAX洛杉矶_1.16 #6"
+      - "优选IPv4_LAX洛杉矶_1.05 #7"
+      - "优选IPv4_SJC圣何塞_1.2 #8"
+      - "优选IPv4_LAX洛杉矶_2.56 #9"
+      - "优选IPv4_LAX洛杉矶_2.34 #10"
+      - "优选IPv4_SEA西雅图_2.29 #11"
+      - "优选IPv4_LAX洛杉矶_2.26 #12"
+      - "优选IPv4_SJC圣何塞_2.26 #13"
+      - "优选IPv4_LAX洛杉矶_2.24 #14"
+      - "优选IPv4_LAX洛杉矶_2.2 #15"
+      - "优选IPv4_LAX洛杉矶_2.19 #16"
+      - "优选IPv4_HKG香港_14.35 #17"
+      - "优选IPv4_HKG香港_11.04 #18"
+      - "优选IPv4_HKG香港_9.96 #19"
+      - "优选IPv4_HKG香港_6.91 #20"
+      - "优选IPv4_FRA法兰克福_5.68 #21"
+      - "优选IPv4_HKG香港_5.66 #22"
+      - "优选IPv4_ICN首尔_1.81 #23"
+      - "优选IPv4_加利福尼亚_1.81 #24"
+      - "优选IPv4_SIN新加坡_0.75 #25"
+      - "优选IPv4_SIN新加坡_0.54 #26"
+      - "优选IPv4_SIN新加坡_0.51 #27"
+      - "优选IPv4_DEN丹佛_2.14 #28"
+      - "优选IPv4_FRA法兰克福_1.86 #29"
+      - "优选IPv4_FRA法兰克福_1.59 #30"
+      - "优选IPv4_FRA法兰克福_1.58 #31"
+      - "优选IPv4_FRA法兰克福_1.58 #32"
+      - "优选IPv4_FRA法兰克福_1.47 #33"
+      - "优选IPv4_LAX洛杉矶_1.46 #34"
+      - "优选IPv4_FRA法兰克福_1.4 #35"
+      - "优选IPv4_LAX洛杉矶_3.48 #36"
+      - "优选IPv4_LAX洛杉矶_3.29 #37"
+      - "优选IPv4_FRA法兰克福_3.15 #38"
+      - "优选IPv4_LAX洛杉矶_3.01 #39"
+      - "优选IPv4_FRA法兰克福_2.78 #40"
+
+  - name: "优选IPv4"
+    type: select
+    proxies:
+      - "优选域名 www.udemy.com #1"
+      - "优选域名 www.digitalocean.com #2"
+      - "优选IPv4_SJC圣何塞_1.43 #1"
+      - "优选IPv4_LAX洛杉矶_1.27 #2"
+      - "优选IPv4_LAX洛杉矶_1.25 #3"
+      - "优选IPv4_LAX洛杉矶_1.23 #4"
+      - "优选IPv4_LAX洛杉矶_1.16 #5"
+      - "优选IPv4_LAX洛杉矶_1.16 #6"
+      - "优选IPv4_LAX洛杉矶_1.05 #7"
+      - "优选IPv4_SJC圣何塞_1.2 #8"
+      - "优选IPv4_LAX洛杉矶_2.56 #9"
+      - "优选IPv4_LAX洛杉矶_2.34 #10"
+      - "优选IPv4_SEA西雅图_2.29 #11"
+      - "优选IPv4_LAX洛杉矶_2.26 #12"
+      - "优选IPv4_SJC圣何塞_2.26 #13"
+      - "优选IPv4_LAX洛杉矶_2.24 #14"
+      - "优选IPv4_LAX洛杉矶_2.2 #15"
+      - "优选IPv4_LAX洛杉矶_2.19 #16"
+      - "优选IPv4_HKG香港_14.35 #17"
+      - "优选IPv4_HKG香港_11.04 #18"
+      - "优选IPv4_HKG香港_9.96 #19"
+      - "优选IPv4_HKG香港_6.91 #20"
+      - "优选IPv4_FRA法兰克福_5.68 #21"
+      - "优选IPv4_HKG香港_5.66 #22"
+      - "优选IPv4_ICN首尔_1.81 #23"
+      - "优选IPv4_加利福尼亚_1.81 #24"
+      - "优选IPv4_SIN新加坡_0.75 #25"
+      - "优选IPv4_SIN新加坡_0.54 #26"
+      - "优选IPv4_SIN新加坡_0.51 #27"
+      - "优选IPv4_DEN丹佛_2.14 #28"
+      - "优选IPv4_FRA法兰克福_1.86 #29"
+      - "优选IPv4_FRA法兰克福_1.59 #30"
+      - "优选IPv4_FRA法兰克福_1.58 #31"
+      - "优选IPv4_FRA法兰克福_1.58 #32"
+      - "优选IPv4_FRA法兰克福_1.47 #33"
+      - "优选IPv4_LAX洛杉矶_1.46 #34"
+      - "优选IPv4_FRA法兰克福_1.4 #35"
+      - "优选IPv4_LAX洛杉矶_3.48 #36"
+      - "优选IPv4_LAX洛杉矶_3.29 #37"
+      - "优选IPv4_FRA法兰克福_3.15 #38"
+      - "优选IPv4_LAX洛杉矶_3.01 #39"
+      - "优选IPv4_FRA法兰克福_2.78 #40"
+
+rules:
+  - GEOSITE,category-ads-all,REJECT
+  - GEOSITE,youtube,CFPilot
+  - GEOSITE,netflix,CFPilot
+  - GEOSITE,disney,CFPilot
+  - GEOSITE,primevideo,CFPilot
+  - GEOSITE,hbo,CFPilot
+  - GEOSITE,bahamut,CFPilot
+  - GEOSITE,spotify,CFPilot
+  - GEOSITE,tiktok,CFPilot
+  - GEOSITE,openai,CFPilot
+  - GEOSITE,anthropic,CFPilot
+  - GEOSITE,google-gemini,CFPilot
+  - GEOSITE,github,CFPilot
+  - GEOSITE,telegram,CFPilot
+  - GEOSITE,google,CFPilot
+  - GEOSITE,twitter,CFPilot
+  - GEOSITE,facebook,CFPilot
+  - GEOSITE,instagram,CFPilot
+  - GEOSITE,wikimedia,CFPilot
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,CFPilot
